@@ -1,8 +1,12 @@
-# AlGaN/GaN-Based Transistor Development
-### Ohmic Contact and Schottky Gate Contact Characterization
+# AlGaN/GaN-Based Transistor Development (On-going: 20% until May 2026)
+**BSc Thesis Project | February 2026 – January 2027 (Expected)**
 
-BSc thesis project — Budapest University of Technology and Economics (BME),
+BSc project - 20% Process Report — Budapest University of Technology and Economics (BME),
 Department of Electronic Devices. Supervisor: Dr. Péter Lajos Neumann.
+
+**Progress Report:** 
+20% completed during the first semester (February–May 2026).
+The thesis project is ongoing, with completion expected in January 2027.
 
 ## Overview
 Electrical characterization of the ohmic and Schottky gate contacts of
@@ -22,3 +26,4 @@ forward I–V measurements and assessing the influence of gate metal choice
 ## Contents
 - `Ohmic-SchottkyContacts_Report.pdf` — full project report
 - `Ohmic-SchottkyContacts_Presentation.pdf` — presentation slides
+
