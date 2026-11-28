@@ -1,7 +1,7 @@
 # AlGaN/GaN-Based Transistor Development (On-going: 20% until May 2026)
 **BSc Thesis Project | February 2026 – January 2027 (Expected)**
 
-BSc project - 20% Process Report — Budapest University of Technology and Economics (BME),
+BSc project — Budapest University of Technology and Economics (BME),
 Department of Electronic Devices. Supervisor: Dr. Péter Lajos Neumann.
 
 **Progress Report:** 
